@@ -5,6 +5,12 @@ Hardware design files for the PIVIC MOS VIC-I 6560/6561 replacement project
 [User Documentation](https://github.com/sodiumlb/pivic-docs)
 [Firmware](https://github.com/sodiumlb/ocula-pivic-firmware)
 
+## PCBWay Shared Projects
+The latest PCB hardware version is also available on PCBWay Shared Projects, where the support goes to fund other new projects from the Retro Hardware Discord community.
+[Main PIVIC board](https://www.pcbway.com/project/shareproject/W1268924AS1P16_Gerber_pivic_1_3_PCB_pivic_1_3_e745800d.html)
+[DVI connector board](https://www.pcbway.com/project/shareproject/W1268924AS1P28_Gerber_DVI_FFC_1_1_PCB_DVI_FFC_44681ff9.html)
+Cable and 3D printed adapter for VIC-20 case integration will need to be sourced separately. 
+
 ## Important notes
 **JLC production batches on Rev 1.2 are showing significant failure rates related to poor soldering of DFN-6 packages U5,U6,U7 and U8. New batches are not recommended while production issues are sorted out.**
 
